@@ -1,0 +1,3 @@
+
+Hello,
+ I am Gitesh Kund, and I am thrilled to be your instructor for this course. I bring over 2 years of specialized experience in Web Development, complemented by 4 years as a technical trainer. My professional journey includes working with renowned organizations such as Infort Technologies and Kiwanotechnology, where I honed my technical and instructional skills. Additionally, I collaborate with various businesses to deliver innovative, tech-driven solutions. With a master’s degree in Computer Applications (MCA), I am passionate about teaching and empowering learners with the knowledge and skills they need to thrive in the ever-evolving world of technology
