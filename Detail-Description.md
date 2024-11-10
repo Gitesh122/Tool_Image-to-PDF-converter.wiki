@@ -1,6 +1,5 @@
-This Python script creates a fully functional desktop application for converting selected images into a multi-page PDF. Below is a detailed breakdown of how the code is structured and how each part works:
 
-1. Module Imports
+# 1. Module Imports
 tkinter: The primary module for creating the graphical user interface (GUI).
 filedialog: A submodule of tkinter used to open file dialogs for selecting files.
 ttk: Provides themed widgets, adding a modern look to the GUI.
