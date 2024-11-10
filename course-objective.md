@@ -1,4 +1,4 @@
-Course Objective: Image Processing and GUI Application Development Using Python
+# Course Objective: Image Processing and GUI Application Development Using Python
 
 Understanding GUI Frameworks: Gain hands-on experience with Python's tkinter library to design and develop user-friendly graphical user interfaces (GUIs). Learn to create layouts, configure widgets, and handle user interactions.
 
