@@ -8,7 +8,7 @@ reportlab.pdfgen: The canvas class from reportlab is used for generating PDFs.
 PIL (Pillow): An external library used for image manipulation, such as loading and resizing images.
 os and pathlib: Used for file and path handling.
 sys: Standard Python library for system-specific parameters and functions.
-2. Class ImageToPDFConverter
+2. # Class ImageToPDFConverter
 This class contains all the logic for creating the GUI, selecting images, previewing them, arranging them in a list, and converting them into a PDF.
 
 __init__ Method
@@ -16,7 +16,7 @@ Initializes the main variables, including a list to hold selected image paths, t
 Calls initialize_ui() to set up the user interface and setup_styles() to configure custom styles for the application.
 setup_styles() Method
 Defines custom ttk styles for UI components, including labels and buttons, enhancing the visual presentation.
-3. User Interface (UI) Creation
+# 3. User Interface (UI) Creation
 The initialize_ui() method organizes the UI into separate sections:
 
 create_title_section()
@@ -36,7 +36,7 @@ create_status_bar()
 Displays a status bar to inform the user of the current state of the application.
 create_theme_selector()
 Adds a dropdown for selecting different themes (e.g., Default, Dark, Light).
-4. Event Handling and Functional Methods
+# 4. Event Handling and Functional Methods
 These methods handle user interactions and perform specific tasks:
 
 change_theme()
@@ -61,14 +61,14 @@ Checks if there are images selected and if a valid PDF name is provided.
 Uses reportlab to create a PDF and adds each selected image as a page.
 Handles exceptions and displays success or error messages.
 Opens the directory containing the generated PDF using os.startfile().
-5. Helper Functions
+# 5. Helper Functions
 The code handles potential errors using try-except blocks to catch and show relevant error messages.
 messagebox alerts: Used to guide the user or report errors.
-6. main() Function
+# 6. main() Function
 Initializes the main Tk() window and sets up properties like the title and dimensions.
 Attempts to set an application icon (icon.ico).
 Runs an instance of the ImageToPDFConverter class and starts the event loop with root.mainloop().
-7. User Experience Enhancements
+# 7. User Experience Enhancements
 Theme selection: Allows switching between Default, Dark, and Light themes for improved usability.
 Move buttons: Up and down buttons make rearranging images easy.
 Preview window: Provides immediate visual feedback for the selected image.
